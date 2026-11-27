@@ -1,1 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101820">
+<title>Assassin Links</title>
+<style>
+:root{--ink:#101820;--red:#8f2028;--parchment:#e8e3d8;--gold:#b79a62;--silver:#aeb9c0}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;min-height:100dvh;background:radial-gradient(circle at top,#33464c 0,#101820 48%,#080b0e 100%);color:var(--parchment);font-family:Arial,Helvetica,sans-serif;display:flex;align-items:center;justify-content:center;padding:22px}
+.page{width:min(100%,430px);border:1px solid #66727a;border-radius:26px;padding:12px;background:#0b1014;box-shadow:0 24px 65px #0009, inset 0 0 0 4px #202a30}
+.profile{height:250px;position:relative;overflow:hidden;border-radius:18px;background:linear-gradient(145deg,#a02a34,#52141c 65%,#171d22);display:grid;place-items:center}
+.profile:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#080b0e70,transparent 60%);pointer-events:none}
+.profile img{width:190px;height:190px;object-fit:cover;border-radius:50%;border:3px solid var(--silver);box-shadow:0 0 0 6px #141a20,0 0 30px #0008}
+.brand{text-align:center;padding:17px 8px 14px}
+.brand h1{font-size:1.35rem;letter-spacing:.16em;text-transform:uppercase}
+.brand p{font-size:.72rem;letter-spacing:.22em;color:var(--gold);margin-top:7px}
+.social{display:flex;justify-content:center;gap:12px;padding:10px;background:var(--parchment);border-radius:999px}
+.social a{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;color:var(--ink);text-decoration:none;font-weight:800;font-size:15px;background:#d4cec2;transition:transform .2s,background .2s}
+.social a:hover{background:var(--gold);transform:translateY(-3px)}
+.links{margin-top:14px;padding:14px;background:linear-gradient(160deg,#8f2028,#54151b);border-radius:18px;display:grid;gap:11px}
+.link{min-height:50px;border-radius:999px;background:var(--parchment);color:#172a3e;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:12px;padding:10px 16px;font-weight:700;font-size:.85rem;letter-spacing:.06em;transition:transform .2s,background .2s,box-shadow .2s}
+.link:hover{background:var(--gold);transform:translateY(-2px);box-shadow:0 7px 18px #0004}
+.link .mark{width:27px;text-align:center;font-size:1.1rem}
+.footer{margin-top:14px;border-radius:16px;background:#e8e3d8;color:#34434a;padding:17px 10px;text-align:center;font-size:.7rem;letter-spacing:.18em}
+.footer span{color:#8f2028;font-weight:bold}
+@media(max-width:360px){body{padding:10px}.page{padding:8px;border-radius:20px}.profile{height:215px}.profile img{width:165px;height:165px}.brand h1{font-size:1.15rem}.link{font-size:.78rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="page">
+<section class="profile"><img src="profile.png" alt="Profile portrait"></section>
+<header class="brand"><h1>Assassin Links</h1><p>NOTHING IS TRUE · EVERYTHING IS PERMITTED</p></header>
+<nav class="social" aria-label="Social links">
+<a href="#" aria-label="Instagram" title="Instagram">◎</a>
+<a href="#" aria-label="Facebook" title="Facebook">f</a>
+<a href="#" aria-label="LinkedIn" title="LinkedIn">in</a>
+<a href="#" aria-label="WhatsApp" title="WhatsApp">✆</a>
+</nav>
+<section class="links" aria-label="Main links">
+<a class="link" href="#"><span class="mark">◎</span>Instagram</a>
+<a class="link" href="#"><span class="mark">f</span>Facebook</a>
+<a class="link" href="#"><span class="mark">in</span>LinkedIn</a>
+<a class="link" href="#"><span class="mark">✆</span>WhatsApp</a>
+</section>
+<footer class="footer">MADE IN THE SHADOWS <span>✦</span></footer>
+</main>
+</body>
+</html>
